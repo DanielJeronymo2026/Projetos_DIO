@@ -7,6 +7,8 @@ Qual modelo de Porsche é mais vendido por Estado?
 Quais anos de modelos de Porsche são mais populares?
 Quais vendedores estão conseguindo mais vendas?
 
+https://danieljeronymo2026.github.io/Projetos_DIO/Dashboard_porsche
+
 # simulador_investimentos
 
 Planilha com cara de aplicativo para simular investimentos em fundo imobiliário.
